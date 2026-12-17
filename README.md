@@ -70,15 +70,19 @@ output = model.generate(
 
 print(f"Response: {output['response']}")
 ```
-## TODO
-
-- [ ] Add SALMONN implementation  
-  *(Not yet included due to environment constraints — SALMONN depends on a specialized setup that is currently incompatible with the rest of the repository.)*
-- [ ] Add citation
-- [ ] Add ArXiv patch  
-
 ## License
 
 This project is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+## Citation
+
+If you found our work useful for your research, please cite our paper:
+  
+    @article{allouche2026mitigating,
+      title={Mitigating Multimodal LLMs Hallucinations via Relevance Propagation at Inference Time},
+      author={Allouche, Itai and Keshet, Joseph},
+      journal={arXiv preprint arXiv:2605.01766},
+      year={2026}
+    }
