@@ -4,6 +4,16 @@
   <img src="assets/fig1.jpg" height="370">
   <img src="assets/fig2.jpg" height="370">
 </h1>
+  <p align="center">
+    <a href="https://www.linkedin.com/in/itai-allouche/">Itai Allouche</a> •
+    <a href="https://keshet.technion.ac.il">Yossi Keshet</a> •
+  </p>
+  
+  <h2 align="center">
+  <div align="center" style="display: flex; justify-content: center; margin-top: 10px;">
+  <a href="https://arxiv.org/abs/2605.01766"><img src="https://img.shields.io/badge/arXiv-2508.07229-b31b1b?style=flat&logo=arXiv&logoColor=white&labelColor=555555" style="margin-right: 5px;"></a>
+</div>
+  </h2>
 
 <p align="center">
 
