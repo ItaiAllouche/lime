@@ -1,4 +1,4 @@
-# Mitigating Multimodal LLMs Hallucinations via Relevance Propagation at Inference Time [ICLR 2027]"
+# Mitigating Multimodal LLMs Hallucinations via Relevance Propagation at Inference Time [ICLR 2027]
 
 <h1 align="center">
   <img src="assets/fig1.jpg" height="370">
